@@ -1,0 +1,1 @@
+MATCH ()-[r:SEND_EMAIL]->() RETURN count(r) AS total

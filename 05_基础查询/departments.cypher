@@ -1,0 +1,1 @@
+MATCH (n:Employee) RETURN n.department AS department,count(n) AS employees ORDER BY employees DESC

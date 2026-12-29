@@ -1,0 +1,1 @@
+MATCH (a:Employee)-[r:SEND_EMAIL]->(b:Employee) RETURN b.id AS employee,count(r) AS degree ORDER BY degree DESC,employee LIMIT 10

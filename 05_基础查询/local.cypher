@@ -1,0 +1,1 @@
+MATCH (a:Employee {id: 0})-[r:SEND_EMAIL]->(b:Employee) RETURN a.id AS sender,b.id AS receiver LIMIT 35

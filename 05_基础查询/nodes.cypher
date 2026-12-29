@@ -1,0 +1,1 @@
+MATCH (n:Employee) RETURN n.id AS id,n.department AS department ORDER BY id

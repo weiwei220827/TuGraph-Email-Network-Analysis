@@ -1,0 +1,1 @@
+MATCH (a:Employee {id: 0})-[:SEND_EMAIL]-(b:Employee) RETURN DISTINCT b.id AS neighbor

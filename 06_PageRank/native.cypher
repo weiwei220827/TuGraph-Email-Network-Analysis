@@ -1,0 +1,1 @@
+CALL algo.pagerank(200) YIELD node,pr RETURN node.id AS id,pr AS pagerank ORDER BY pagerank DESC

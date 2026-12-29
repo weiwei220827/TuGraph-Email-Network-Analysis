@@ -1,0 +1,1 @@
+MATCH (a:Employee)-[:SEND_EMAIL]->(b:Employee) RETURN a.id AS src,b.id AS dst

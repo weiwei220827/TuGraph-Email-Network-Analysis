@@ -1,0 +1,51 @@
+{
+  "schema": [
+    {
+      "label": "Employee",
+      "type": "VERTEX",
+      "primary": "id",
+      "properties": [
+        {
+          "name": "id",
+          "type": "INT32"
+        },
+        {
+          "name": "department",
+          "type": "INT32"
+        }
+      ]
+    },
+    {
+      "label": "SEND_EMAIL",
+      "type": "EDGE",
+      "constraints": [
+        [
+          "Employee",
+          "Employee"
+        ]
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": "02_预处理数据/employees.csv",
+      "label": "Employee",
+      "format": "CSV",
+      "columns": [
+        "id",
+        "department"
+      ]
+    },
+    {
+      "path": "02_预处理数据/send.csv",
+      "label": "SEND_EMAIL",
+      "format": "CSV",
+      "SRC_ID": "Employee",
+      "DST_ID": "Employee",
+      "columns": [
+        "SRC_ID",
+        "DST_ID"
+      ]
+    }
+  ]
+}

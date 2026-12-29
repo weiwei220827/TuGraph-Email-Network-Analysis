@@ -1,0 +1,1 @@
+MATCH (n:Employee) RETURN count(n) AS total

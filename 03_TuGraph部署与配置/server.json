@@ -1,0 +1,16 @@
+{
+  "directory": "/home/c/\u4f5c\u4e1a/\u4f5c\u4e1a2/db",
+  "host": "127.0.0.1",
+  "port": 17070,
+  "rpc_port": 9090,
+  "enable_rpc": false,
+  "bolt_port": 0,
+  "enable_ha": false,
+  "verbose": 1,
+  "log_dir": "/home/c/\u4f5c\u4e1a/\u4f5c\u4e1a2/db_logs",
+  "disable_auth": false,
+  "ssl_auth": false,
+  "server_key": "/usr/local/etc/lgraph/server-key.pem",
+  "server_cert": "/usr/local/etc/lgraph/server-cert.pem",
+  "web": "/home/c/\u4f5c\u4e1a/\u4f5c\u4e1a2/runtime/usr/local/share/lgraph/resource"
+}

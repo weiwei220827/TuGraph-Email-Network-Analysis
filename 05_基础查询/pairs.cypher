@@ -1,0 +1,1 @@
+MATCH (a:Employee)-[r:SEND_EMAIL]->(b:Employee) RETURN a.department AS sender,b.department AS receiver,count(r) AS links ORDER BY links DESC LIMIT 10

@@ -1,0 +1,1 @@
+MATCH (n:Result) RETURN n.id AS employee,n.pagerank AS pagerank,n.community AS community,n.x AS x,n.y AS y ORDER BY pagerank DESC
